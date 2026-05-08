@@ -1,0 +1,29 @@
+# API Keys & Secrets
+.env
+*.key
+*.pem
+secrets.json
+config.json
+credentials.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Project Specific
+youtube_automation/**/secrets/
